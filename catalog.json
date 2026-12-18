@@ -1,0 +1,149 @@
+{
+  "version": "ans-catalog.v1",
+  "entries": [
+    {
+      "id": "github:agentnameservice/ans-spec",
+      "parent": null,
+      "name": "ans-spec",
+      "url": "https://github.com/agentnameservice/ans-spec",
+      "description": "ANS protocol specifications based on the IETF ANS draft, covering registration, discovery, transparency, and verification.",
+      "category": "specifications",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-spec:path:spec/discovery-profiles/ans-dnsaid.md",
+      "parent": "github:agentnameservice/ans-spec",
+      "name": "DNS-AID discovery profile",
+      "url": "https://github.com/agentnameservice/ans-spec/blob/spec-v0.1/spec/discovery-profiles/ans-dnsaid.md",
+      "description": "Discovery profile aligning ANS endpoint discovery with DNS-AID SVCB records.",
+      "category": "specifications",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/trust-index-spec",
+      "parent": null,
+      "name": "trust-index-spec",
+      "url": "https://github.com/agentnameservice/trust-index-spec",
+      "description": "Specification for the ANS Trust Index, its five scoring dimensions, and evaluation formats.",
+      "category": "specifications",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/agent-trust-discovery",
+      "parent": null,
+      "name": "agent-trust-discovery",
+      "url": "https://github.com/agentnameservice/agent-trust-discovery",
+      "description": "Go reference implementation of the ANS Trust Index, indexing registered agents and serving explainable trust evaluations through a search API.",
+      "category": "reference-implementations",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans",
+      "parent": null,
+      "name": "ans",
+      "url": "https://github.com/agentnameservice/ans",
+      "description": "Reference implementation of the ANS Registration Authority, Transparency Log, and offline verifier in Go, with a runnable local demo.",
+      "category": "reference-implementations",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-sdk-go",
+      "parent": null,
+      "name": "ans-sdk-go",
+      "url": "https://github.com/agentnameservice/ans-sdk-go",
+      "description": "Go SDK for ANS: registry and transparency clients, verification, and the `ans-cli` command-line tool.",
+      "category": "sdks-and-cli",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-sdk-java",
+      "parent": null,
+      "name": "ans-sdk-java",
+      "url": "https://github.com/agentnameservice/ans-sdk-java",
+      "description": "Java SDK for ANS: registration, discovery, cryptography, and agent client modules.",
+      "category": "sdks-and-cli",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-sdk-rust",
+      "parent": null,
+      "name": "ans-sdk-rust",
+      "url": "https://github.com/agentnameservice/ans-sdk-rust",
+      "description": "Rust SDK for ANS: API clients, shared types, and verification libraries with rustls support.",
+      "category": "sdks-and-cli",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-gateway-auth",
+      "parent": null,
+      "name": "ans-gateway-auth",
+      "url": "https://github.com/agentnameservice/ans-gateway-auth",
+      "description": "ANS-6 Method B proof-of-possession authentication for agentgateway and Agent Router through Envoy ext_authz, with deployment recipes and end-to-end suites.",
+      "category": "integrations-and-gateways",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-openshell",
+      "parent": null,
+      "name": "ans-openshell",
+      "url": "https://github.com/agentnameservice/ans-openshell",
+      "description": "Research preview adding ANS identity to agents running in NVIDIA OpenShell, with signing middleware and destination registration checks outside the sandbox.",
+      "category": "integrations-and-gateways",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-connectors",
+      "parent": null,
+      "name": "ans-connectors",
+      "url": "https://github.com/agentnameservice/ans-connectors",
+      "description": "Connector recipes, templates, and validation tooling for integrating ANS into other tools and platforms.",
+      "category": "examples-and-recipes",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-sdk-java:path:ans-sdk-agent-client/examples",
+      "parent": "github:agentnameservice/ans-sdk-java",
+      "name": "Java protocol examples",
+      "url": "https://github.com/agentnameservice/ans-sdk-java/tree/main/ans-sdk-agent-client/examples",
+      "description": "A2A, MCP, and HTTP client examples using the Java SDK's verification support.",
+      "category": "examples-and-recipes",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-sdk-rust:path:crates/ans-verify/examples/mcp_mtls_client.rs",
+      "parent": "github:agentnameservice/ans-sdk-rust",
+      "name": "Rust MCP client example",
+      "url": "https://github.com/agentnameservice/ans-sdk-rust/blob/main/crates/ans-verify/examples/mcp_mtls_client.rs",
+      "description": "MCP client example using the Rust SDK's verification support.",
+      "category": "examples-and-recipes",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-repo-template",
+      "parent": null,
+      "name": "ans-repo-template",
+      "url": "https://github.com/agentnameservice/ans-repo-template",
+      "description": "Starter files and shared workflows for new ANS repositories.",
+      "category": "project-and-community",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/ans-site",
+      "parent": null,
+      "name": "ans-site",
+      "url": "https://github.com/agentnameservice/ans-site",
+      "description": "Source for ansinfo.ai, the ANS community website and documentation.",
+      "category": "project-and-community",
+      "evidence": []
+    },
+    {
+      "id": "github:agentnameservice/governance",
+      "parent": null,
+      "name": "governance",
+      "url": "https://github.com/agentnameservice/governance",
+      "description": "Project charter, governance documents, and confirmed maintainer rosters.",
+      "category": "project-and-community",
+      "evidence": []
+    }
+  ]
+}
