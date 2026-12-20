@@ -75,4 +75,26 @@ The machine-readable export of this list is [`catalog.json`](catalog.json), gene
 
 ## Contributing
 
-To suggest a resource, open a pull request adding one line in the right section with a short description of how it uses ANS. Entries linking to a path inside another listed repository become child entries in the catalog feed rather than independent projects. See [Contributing](CONTRIBUTING.md) for the entry format, evidence rules, and review process.
+To suggest a resource — including clients, gateways, security/verification tools, skills, templates, or documented integrations — open a pull request adding one line in the right section with a short description of how it uses ANS. Entries linking to a path inside another listed repository become child entries in the catalog feed rather than independent projects. See [Contributing](CONTRIBUTING.md) for the entry format, evidence rules, and review process.
+
+### Submit with a coding agent
+
+If you use a coding agent in your repository, paste this prompt to prepare a pull request:
+
+```text
+Read https://github.com/agentnameservice/awesome-ans/blob/main/CONTRIBUTING.md and README.md.
+Add one alphabetical entry for this repository in the matching section of README.md
+(`- [Name](https://github.com/owner/repo) - One-line description ending with a period.`),
+run `python3 scripts/generate_catalog.py` and `python3 scripts/generate_catalog.py --check`,
+and show me the diff before opening a pull request to agentnameservice/awesome-ans.
+```
+
+### README badge
+
+Once your project is listed, you can link back to Awesome ANS from your repository's README:
+
+```markdown
+[![Listed in Awesome ANS](https://ansinfo.ai/badges/awesome-ans.svg)](https://github.com/agentnameservice/awesome-ans)
+```
+
+A per-repository badge is also generated automatically from `catalog.json` at `https://ansinfo.ai/badges/<owner>/<repo>.svg` once published on `ansinfo.ai`.
