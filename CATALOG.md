@@ -44,6 +44,8 @@ Each evidence object:
 | `type` | string | Evidence kind, such as `connector-recipe` or `readiness-report`. |
 | `url` | string | Link to the accepted artifact, recipe path, or report. |
 | `date` | string | Capture or acceptance date, ISO `YYYY-MM-DD`. |
+| `score` | integer | Optional 0–100 score from the reviewed `ans-cli readiness check` report. |
+| `grade` | string | Optional letter grade (`A`–`F`) matching the readiness score. |
 | `labels` | array | Any of `recipe_tested`, `live_identity_verified`, `client_tested` — only when the corresponding evidence actually exists. |
 | `note` | string | Optional short context, such as the tested version or profile. |
 
@@ -67,6 +69,8 @@ The following illustrates how an accepted connector recipe would link once the [
       "type": "connector-recipe",
       "url": "https://github.com/agentnameservice/ans-connectors/tree/main/recipes/remote-mcp/ans-gateway-auth-mcpecho",
       "date": "2026-01-06",
+      "score": 100,
+      "grade": "A",
       "labels": ["recipe_tested"],
       "note": "Readiness report from the accepting pull request; fixture-scoped, not live identity verification."
     }
